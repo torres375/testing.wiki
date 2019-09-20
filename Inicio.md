@@ -1,4 +1,4 @@
-# Grupo 2
+# Bike life style
 
 ## Integrantes
 # Scrum leader
@@ -9,3 +9,4 @@
 * Deisy Tatiana Macias Cárdenas
 * Juan Emilio Galindo Vertel
 * Wilfrido Torres Jaramillo
+
