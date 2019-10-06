@@ -15,4 +15,5 @@
 * ###  [City bike life style](https://github.com/torres375/testing/wiki/City-bike-life-style)
 * ###  [Sport bike life style](https://github.com/torres375/testing/wiki/Sport-bike-life-style)
 
-## [Project Scope] (https://github.com/torres375/testing/wiki/Project-Scope)
+##  Project Scope
+###  [Alcance del Proyecto](https://github.com/torres375/testing/wiki/Project-Scope)
